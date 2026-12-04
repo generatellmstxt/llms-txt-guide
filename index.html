@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>llms.txt — a short, honest guide</title>
+<meta name="description" content="What llms.txt is, what goes in the file, and how to add one to WordPress, Shopify, Next.js and plain HTML sites.">
+<style>
+  body { font-family: Georgia, 'Times New Roman', serif; color: #222; background: #fdfdfa; margin: 0; }
+  main { max-width: 680px; margin: 0 auto; padding: 48px 20px 64px; line-height: 1.65; }
+  h1 { font-size: 30px; line-height: 1.25; margin-bottom: 8px; }
+  h2 { font-size: 21px; margin-top: 36px; }
+  p, li { font-size: 17px; }
+  a { color: #1a56db; }
+  code { background: #f0efe9; padding: 1px 5px; border-radius: 3px; font-size: 15px; }
+  .byline { color: #666; font-size: 14px; margin-bottom: 32px; }
+  footer { margin-top: 48px; border-top: 1px solid #ddd; padding-top: 16px; color: #666; font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>llms.txt — a short, honest guide</h1>
+  <p class="byline">Notes from the team behind the free llms.txt generator. Last updated December 2026.</p>
+
+  <p>Somewhere in the last year, the visitors reading your website stopped being only people. ChatGPT, Claude, Perplexity and a long list of smaller AI tools now crawl pages too, and they read differently. They are not looking at your design. They are looking for the pages that explain what you do, in text they can lift and quote.</p>
+
+  <p><code>llms.txt</code> is a small file that helps them. It sits at the root of your site — <code>yoursite.com/llms.txt</code> — and holds a short description of the site plus a list of the pages that matter, each with a line about what is on it. That is the whole idea. No schema, no JavaScript, no cost.</p>
+
+  <h2>What it will not do</h2>
+
+  <p>It will not improve your Google ranking. Google has said plainly that its search crawler ignores the file, and nothing since has changed that. If a service promises rankings from an llms.txt file, keep your money. The honest case for adding one is narrower: when an AI assistant goes looking for pages like yours, the file makes the right ones easy to find.</p>
+
+  <h2>What goes in the file</h2>
+
+  <p>Three things, in plain markdown:</p>
+
+  <ul>
+    <li>The name of the site, as a heading.</li>
+    <li>Two or three sentences on what the site is for.</li>
+    <li>Your most useful pages, grouped if you like, each with a short note. Ten to twenty links is a good size for most sites.</li>
+  </ul>
+
+  <p>There is also <code>llms-full.txt</code>, which carries the full text of those pages rather than links to them. It suits documentation and help centres. For a normal site it is usually more file than anyone needs, and it goes stale quickly, so only use it if you can keep it current.</p>
+
+  <h2>Where the file goes</h2>
+
+  <p>It depends on the platform, and this is where most people trip up:</p>
+
+  <ul>
+    <li><strong>WordPress</strong> — the file belongs in the site root, next to <code>robots.txt</code>.</li>
+    <li><strong>Next.js and Astro</strong> — put it in the <code>/public</code> folder and it ships with the build.</li>
+    <li><strong>Shopify</strong> — upload it under Files, then add a URL redirect so <code>/llms.txt</code> points at it.</li>
+    <li><strong>Plain HTML sites</strong> — drop it in the same folder as your homepage.</li>
+  </ul>
+
+  <p>Writing one by hand takes ten minutes. If your site has a sitemap, a generator can draft it for you — our <a href="https://llms-txt-generator.net">free llms.txt generator</a> does exactly that, with no account and nothing to install. For the background, <a href="https://llms-txt-generator.net/what-is-llms-txt">What is llms.txt?</a> explains the proposal in plain English, and the <a href="https://llms-txt-generator.net/blog/how-to-add-llms-txt-all-platforms">step-by-step guide</a> covers each platform with screenshots.</p>
+
+  <h2>The one-minute check</h2>
+
+  <p>When you think you are done, type <code>yourdomain.com/llms.txt</code> into a browser. Raw text on the screen means it worked. If your normal homepage shows up instead, the file is in the wrong place — that single check catches nearly every mistake.</p>
+
+  <footer>
+    <p>Published by the LLMs TXT Generator team. Questions: contact@llms-txt-generator.net</p>
+  </footer>
+</main>
+</body>
+</html>
